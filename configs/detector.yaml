@@ -1,0 +1,23 @@
+# YOLO26m whole-box (amodal) detector, GDRNPP's YOLOX recipe (detect/augment.py), trained on 4 render seeds
+# (~10.4k frames, data/prepare.py build --amodal). detect/train.py reads this; command-line flags override it.
+model: yolo26m.pt
+epochs: 30
+batch: 8                    # 4 per GPU on two T4s
+imgsz: 960
+device: "0,1"
+optimizer: AdamW
+lr0: 0.0005
+warmup_epochs: 5
+lr_anneal_end: 15           # cosine LR decay from warmup to this epoch, then lr_floor x lr0
+lr_floor: 0.05
+val: false                  # no validation between epochs (evaluate/score.py scores the run)
+mosaic: 1.0
+close_mosaic: 15            # last 15 epochs without mosaic / mixup / affine
+scale: 0.9                  # zoom 0.1-1.9x, YOLOX mosaic_scale (0.1, 2)
+translate: 0.1
+degrees: 10.0
+shear: 2.0
+mixup: 1.0
+multi_scale: 0.25           # random input size 720-1200 per batch
+save_period: 5
+stop_hours: 11.0            # stop after the first epoch past 11 h (one Kaggle session), resumable with --resume

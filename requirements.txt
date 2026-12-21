@@ -1,0 +1,7 @@
+# Rendering, data preparation, training and evaluation (Python 3.10-3.13). SAM 2 and SAM-6D: see README.
+blenderproc>=2.8
+ultralytics==8.4.189
+pycocotools>=2.0.8
+opencv-python>=4.9
+numpy
+pyyaml

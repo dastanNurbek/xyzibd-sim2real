@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/xyzibd/
+data/cc_textures/
+data/real/
+data/raw*/
+data/prep*/
+data/sam_labels*/
+renders/
+runs/
+weights/
+ext/
+*.pt
+*.pth
+*.chunk

@@ -1,0 +1,25 @@
+# SAM 2.1-L mask decoder fine-tune (segment/train.py), the run scored in results/: 10 epochs, stretch input,
+# whole-box prompts with the detector's measured box noise.
+box_noise:                  # segment/train.py noise: detector box errors on held-out renders
+  min_visib: 0.4
+  imgsz: 960
+  conf: 0.1
+fit:
+  sam: sam2.1_l.pt          # Ultralytics SAM 2.1-L weights (downloaded if missing)
+  epochs: 10
+  lr: 0.0001
+  weight_decay: 0.1
+  clip_grad: 0.1            # gradient norm
+  warmup_frac: 0.05         # share of all optimizer updates
+  anneal_end: 5.0           # epoch where the cosine reaches lr_floor x lr
+  lr_floor: 0.05
+  imgs_per_gpu: 1
+  accum: 8                  # 2 GPUs x 1 x 8 = 16 images per update
+  boxes_per_image: 32
+  hflip: 0.5
+  min_visib: 0.4            # parts less visible are not trained on
+  min_area: 100             # visible px at 1024 x 1024
+  val_limit: 90             # held-out render frames for selection
+  real_val_limit: 90        # real val frames logged
+  workers: 2
+  seed: 0

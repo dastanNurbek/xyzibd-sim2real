@@ -1,0 +1,4 @@
+time,name,split,weights,images,imgsz,box_AP,box_AP50,box_AP75,mask_AP,mask_AP50,mask_AP75,agnostic_AP,agnostic_AP50
+2026-12-05T17:38:13,detector,real_val,detector,750,960,85.03,97.56,94.38,,,,,
+2026-12-05T17:38:13,detector_sam2stretchft,real_val,"detector + SAM 2.1-L stretch, tuned decoder",750,960,76.12,96.43,84.33,66.36,94.21,79.37,65.02,95.41
+2026-12-05T17:38:13,detector_sam2stretchft_q,real_val,"detector + SAM 2.1-L stretch, tuned decoder, score x predicted IoU",750,960,,,,68.08,94.99,81.38,,

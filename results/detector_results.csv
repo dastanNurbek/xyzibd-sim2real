@@ -1,0 +1,3 @@
+time,name,split,weights,images,imgsz,box_AP,box_AP50,box_AP75,mask_AP,mask_AP50,mask_AP75,agnostic_AP,agnostic_AP50
+2026-11-30T04:36:37,detector,real_val,detector,750,960,85.03,97.56,94.38,,,,,
+2026-11-30T04:37:06,detector,render_val,detector,90,960,86.84,99.29,94.71,,,,,
