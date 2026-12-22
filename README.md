@@ -83,7 +83,7 @@ Each step changed one thing. After the detector, the 6D pipeline went from 0.873
 with a retrained decoder (new recipe, images stretched to a square as SAM 2 expects), and to 0.896 after keeping
 weaker masks (score cut-off 0.3 to 0.1). Per-part and validation scores are in [results/](results/README.md).
 
-<!-- TODO: link the BOP leaderboard entries once they are public. -->
+On 22 Dec 2026, the 2D detection entry ([YOLO26-SAM2-SAM6D (detector, custom synth)](https://bop.felk.cvut.cz/method_info/2098/)) is #1 on the [XYZ-IBD 2D detection leaderboard](https://bop.felk.cvut.cz/leaderboards/detection-bop22/xyz-ibd/), and the 6D entry ([YOLO26-SAM2-SAM6D (custom synth)](https://bop.felk.cvut.cz/method_info/2099/)) is #6 and the second best single-view entry on the [XYZ-IBD 6D detection leaderboard](https://bop.felk.cvut.cz/leaderboards/pose-detection-bop24/xyz-ibd/).
 
 # Setup
 
